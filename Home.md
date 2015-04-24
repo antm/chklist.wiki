@@ -7,7 +7,7 @@ Journaling the Fun Fiesta!!
 2015/04/24 - 
 * First pass of positioning w/drag & drop
 * New name ideas - Upward, Onward?
-* Illustrator mockup of the Time Blocking View.![Time Block View](https://www.dropbox.com/s/hiad4vahvk1j4zd/View_Time_Blocking?dl=0)
+* Illustrator mockup of the Time Blocking View.![Time Block View](https://dl.dropboxusercontent.com/u/6121169/Upward/View_Time_Blocking)
 **What happens if you haven't completed a task?  Time Blocking view always projects based on the current time.
 * We like the idea of variable fonts & colors to add a little delight when interacting with the app.
 * Releases & versions will use Western theme as an homage.  First release is ##Rojos
